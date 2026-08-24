@@ -1,0 +1,1 @@
+ALTER TABLE `grades` ADD CONSTRAINT `grade_student_assessment_unique` UNIQUE(`studentId`,`classId`,`subjectId`,`assessmentName`,`term`);

@@ -1,0 +1,15 @@
+# Dependências e artefatos recriados pelo processo de build
+node_modules
+dist
+
+# Metadados, logs e arquivos temporários locais
+.git
+.manus
+.manus-logs
+*.log
+
+# Documentação e anotações internas que não participam da execução
+docs
+content-notes.md
+verification-notes.md
+todo.md

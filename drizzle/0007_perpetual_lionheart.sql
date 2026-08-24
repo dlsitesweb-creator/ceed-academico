@@ -1,0 +1,1 @@
+ALTER TABLE `teaching_assignments` ADD CONSTRAINT `teaching_assignment_class_subject_unique` UNIQUE(`classId`,`subjectId`);

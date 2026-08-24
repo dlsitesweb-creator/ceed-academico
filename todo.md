@@ -1,0 +1,162 @@
+# Project TODO
+
+- [x] Definir o modelo de dados acadêmico com usuários, perfis, turmas, disciplinas, matrículas, notas, frequência e comunicados.
+- [x] Estender a autenticação Manus OAuth com papéis `admin`, `professor` e `aluno`, guardas de rota e autorizações no servidor.
+- [x] Preparar e publicar o brasão oficial recebido como ativo estático seguro para uso no aplicativo.
+- [x] Construir site institucional responsivo com hero, sobre, missão/visão/valores, níveis de ensino, galeria, contato e rodapé.
+- [x] Aplicar identidade CEED em azul-marinho e dourado, tipografia elegante, estados de acessibilidade e animações compatíveis com redução de movimento.
+- [x] Criar o portal administrativo com métricas ao vivo, gestão de usuários, turmas, disciplinas, matrículas e comunicados.
+- [x] Criar o portal do professor para consultar turmas e alunos, lançar notas, registrar frequência e ler comunicados autorizados.
+- [x] Criar o portal do aluno para consultar boletim, frequência, horário, dados de matrícula e comunicados autorizados.
+- [x] Implementar publicação de comunicados segmentados por papel e categoria de prioridade.
+- [x] Adiar a configuração de alertas por e-mail conforme solicitado pelo usuário, preservando os comunicados internos segmentados.
+- [x] Registrar que a integração externa de e-mail ficará para uma etapa futura, após definição do serviço e do remetente institucional.
+- [x] Adicionar testes Vitest para regras de papéis, validações acadêmicas e segmentação de comunicados.
+- [x] Validar em interface os fluxos institucionais, autenticação, autorização e operações acadêmicas centrais.
+- [x] Criar checkpoint final somente após concluir e revisar todas as tarefas.
+- [x] Implementar a base inicial dos portais administrativos, docentes e discentes com dados persistentes, autorizações no servidor e estados vazios sem dados acadêmicos fictícios.
+- [x] Adicionar edição e desativação administrativa de turmas e disciplinas, além de edição e remoção de comunicados segmentados.
+- [x] Modelar horários acadêmicos persistentes e apresentá-los de forma estruturada no portal do aluno.
+- [x] Cobrir com Vitest as validações de matrícula, nota, frequência e a segmentação de comunicados por papel e turma.
+- [x] Registrar validações finais dos fluxos de administração, professor, aluno e bloqueio de acesso no ambiente de interface.
+- [x] Remover da página inicial todas as imagens geradas por IA e substituir somente por imagens institucionais fornecidas pelo usuário.
+- [x] Publicar as seis fotografias institucionais recebidas como ativos do projeto e aplicá-las no hero, ambiente escolar e galeria da página inicial.
+- [x] Incluir bandeiras de Brasil, Estados Unidos e Espanha no topo como seletor funcional de idioma para todo o conteúdo público visível.
+- [x] Garantir semântica, rótulos acessíveis e foco por teclado compatíveis com leitores de tela, incluindo TalkBack.
+- [x] Validar a página inicial atualizada em desktop e mobile antes do checkpoint de atualização.
+- [x] Traduzir as seções Sobre, Proposta, Ensino, Galeria, Diferenciais, Contato, rodapé e CTAs relacionados para inglês e espanhol, preservando a semântica acessível.
+- [x] Analisar a referência visual fornecida e mapear seus princípios de layout para o portal interno do CEED sem copiar a marca ou o conteúdo de terceiros.
+- [x] Substituir a exigência de Manus OAuth por autenticação própria segura de usuário e senha para os portais internos.
+- [x] Criar a conta administrativa inicial com o identificador informado pelo usuário, sem armazenar a senha em código ou no banco em texto simples.
+- [x] Permitir que administradores criem, ativem, desativem e redefinam acesso a perfis de administrador, professor e aluno.
+- [x] Concluir o redesenho abrangente da tela de entrada e dos painéis internos principais seguindo a referência visual aprovada.
+- [x] Adicionar testes para login próprio, sessão, permissões e gestão de perfis.
+- [x] Cobrir a criação de usuário admin, professor e aluno, a alteração de status e a redefinição de senha por procedimentos administrativos.
+- [x] Replicar a hierarquia visual das referências: faixa superior de acessibilidade e idiomas, cabeçalho claro e CTAs de acesso.
+- [x] Reestruturar o hero institucional em dois painéis com fotografia real, texto editorial, botões e cartão de informação do portal.
+- [x] Padronizar todas as seções institucionais com fundo azul-claro, rótulos em cápsula, títulos editoriais e cartões discretos.
+- [x] Refinar o dashboard acadêmico, a área de pessoas e os painéis de métricas com a hierarquia da referência.
+- [x] Validar visualmente em desktop e mobile tanto a home quanto as telas internas revisadas, sem alterar autenticação local ou permissões do portal.
+- [x] Padronizar as subpáginas administrativas, docentes e discentes com fundos azulados, bordas claras, cartões leves e cabeçalhos consistentes.
+- [x] Registrar verificações visuais desktop e mobile das principais telas internas após o redesenho abrangente.
+- [x] Uniformizar as seções de Tecnologia/Aprendizagem e Contato com a nova linguagem clara e os cartões de referência.
+- [x] Uniformizar as seções de Tecnologia/Aprendizagem e Contato com a nova linguagem clara e os cartões de referência.
+- [x] Corrigir a falha de persistência ao criar a conta administrativa local e novos perfis pelo portal.
+- [x] Melhorar a mensagem de erro de criação de conta para evitar exposição de detalhes internos do banco de dados.
+- [x] Validar em desenvolvimento e produção o cadastro, login e gerenciamento de contas locais após a correção.
+- [x] Cobrir a conversão de conta existente por e-mail e a duplicidade de usuário em testes de contas locais.
+- [x] Cobrir o conflito de nome de usuário já cadastrado com mensagem amigável no fluxo administrativo.
+- [x] Confirmar o fluxo de criação de uma conta local em ambiente integrado sem expor dados técnicos ao administrador.
+- [x] Preparar um prompt técnico externo para arquivos por turma, avaliações online, cookies, atendimento em chat e o novo papel de secretaria.
+- [x] Remover qualquer aviso que trate depoimentos reais como conteúdo de exemplo, preservando os depoimentos autorizados.
+- [x] Implementar armazenamento protegido de materiais por turma para professores e administradores, com acesso restrito por matrícula.
+- [x] Implementar trabalhos online temporizados, perguntas, tentativa única, expiração validada no servidor e correção automática ou manual.
+- [x] Adicionar banner de consentimento de cookies acessível, preferências persistentes, analytics condicionado ao aceite e página de privacidade.
+- [x] Criar o papel de Secretaria, conta inicial segura e permissões restritas a alunos, matrículas e senhas; o atendimento será conectado na central própria.
+- [x] Implementar central de atendimento entre aluno e Secretaria com mensagens persistentes, polling, status, encerramento e avaliação de 0 a 5.
+- [x] Criar fichas administrativas de conversas encerradas, métricas de atendimento e gráfico de satisfação.
+- [x] Implementar exportação de ficha de atendimento em PDF com HMAC SHA-256 verificável, QR code e registro de exportação.
+- [x] Criar testes para controles de autorização da Secretaria e atendimento, assinatura verificável e regras de tempo das avaliações.
+- [x] Refinar a paleta visual para tons mais sóbrios, priorizando azul-marinho, azul institucional e dourado do brasão.
+- [x] Aplicar animações de apresentação fluidas e discretas, com transições inspiradas em interfaces Apple e respeito à redução de movimento.
+- [x] Validar em desktop e mobile a atualização de identidade visual e movimento.
+- [x] Validar no navegador as animações de hero, revelação, hover e rolagem, com confirmação do layout móvel e da regra de movimento reduzido antes da publicação.
+- [x] Diagnosticar e corrigir a regressão visual após o refinamento de paleta e animações, removendo a dependência de animação experimental que podia ocultar seções.
+- [x] Revalidar a página institucional reparada em desktop e mobile antes de publicar.
+- [x] Remover acentos dourados e consolidar a identidade visual do site em azul e branco, conforme o brasão oficial.
+- [x] Tornar funcional o controle de leitura em voz alta, com estados acessíveis de iniciar, pausar e encerrar usando a síntese de fala nativa do navegador.
+- [x] Completar a tradução para inglês e espanhol de todo o conteúdo público, incluindo hero, cartões, contatos, rodapé, cookies e controles.
+- [x] Configurar o favicon usando o arquivo de marca fornecido pelo usuário.
+- [x] Validar as novas cores, idiomas, leitura e favicon em desktop e mobile antes de publicar.
+- [x] Corrigir e comprovar o controle de leitura em voz alta, com estado visível e acionamento efetivo da síntese de fala coberto por teste automatizado.
+- [x] Traduzir os rótulos acessíveis e textos alternativos restantes conforme o idioma selecionado.
+- [x] Revalidar em desktop e mobile as cores, idiomas, leitura e favicon após as correções.
+- [x] Adicionar e executar teste integrado do controlador do leitor, cobrindo iniciar, pausar, retomar e encerrar.
+- [x] Validar os idiomas, a leitura e o favicon em desktop e no layout móvel após os testes integrados.
+- [x] Comprovar no navegador o fluxo visível completo do leitor: iniciar, pausar, retomar e encerrar, com comandos nativos registrados.
+- [x] Revalidar a disponibilidade dos controles em layout móvel após a comprovação do leitor.
+- [x] Validar interativamente os controles de idioma, leitor e menu com o modo móvel ativo.
+- [x] Confirmar em viewport móvel real a presença do menu e dos controles de idioma e leitura, com abertura, idioma em inglês, leitura ativa e favicon validados automaticamente.
+- [x] Adicionar modo escuro persistente e acessível para toda a página, integrado à faixa de idiomas.
+- [x] Ajustar o leitor para anunciar apenas o elemento acionado por foco, toque ou cursor, sem ler a página inteira automaticamente.
+- [x] Permitir a exclusão administrativa segura de perfis e turmas, com bloqueios para dados vinculados e confirmação explícita.
+- [x] Testar modo escuro, leitura contextual, exclusões autorizadas e layouts desktop/mobile antes de publicar.
+- [x] Confirmar que criação, edição, status, senha e exclusão coexistem nas áreas de pessoas e turmas.
+- [x] Validar a proteção de contas e turmas com registros vinculados por testes automatizados e revisão do portal administrativo.
+- [x] Reexecutar a validação de tipos, testes e interface após os ajustes finais do modo escuro.
+
+- [x] Diagnosticar e corrigir o carregamento das imagens institucionais em ambiente publicado.
+- [x] Criar central de documentos institucionais para Administração e Secretaria, com geração, PDF e verificação pública criptográfica.
+- [x] Modelar documentos emitidos, histórico, controles de acesso e assinatura HMAC com código de verificação e QR code.
+- [x] Criar tutorial animado, automático no primeiro acesso do aluno e reabrível pelo botão de ajuda do portal.
+- [x] Cobrir documentos e tutorial com testes automatizados, validação de interface e publicação da atualização.
+- [x] Validar no domínio publicado o carregamento perceptível das imagens institucionais após a correção.
+- [x] Validar a central de documentos nos portais Administração e Secretaria e a verificação pública sem registrar conteúdo demonstrativo.
+- [x] Validar o tutorial do aluno em primeiro acesso e por reabertura manual sem depender de dados acadêmicos fictícios.
+- [x] Salvar e publicar o checkpoint desta atualização após as validações finais.
+
+- [x] Preservar somente as contas Administrador CEED, Darlan L. e Secretaria CEED, com Darlan como administrador e credencial definida pelo usuário.
+- [x] Remover permanentemente os dados acadêmicos e vínculos autorizados pelo usuário, preservando as contas necessárias e a integridade do sistema.
+- [x] Impedir emissão de documento sem os campos obrigatórios e oferecer opções selecionáveis de ocorrências e casos escolares por modelo.
+- [x] Permitir atribuição e remoção de múltiplas disciplinas por professor, bloqueando professores concorrentes na mesma turma e disciplina e restringindo cada docente às suas atribuições.
+- [x] Remover completamente o modo escuro da interface e os controles relacionados.
+- [x] Aplicar o selo fornecido da DL WEB no rodapé institucional com carregamento seguro.
+- [x] Validar limpeza, contas, documentos, permissões docentes, tema e rodapé antes da publicação.
+- [x] Remover integralmente as referências de modo escuro da Home e do provedor de tema, sem controle apenas oculto.
+- [x] Comprovar no navegador a renderização do selo DL WEB no rodapé.
+- [x] Cobrir por teste automatizado o bloqueio da atuação docente fora da turma e disciplina atribuídas.
+
+- [x] Remover a seleção de turma da atribuição administrativa de professor e vincular o docente somente às disciplinas autorizadas.
+- [x] Atualizar a regra de acesso docente para validar a disciplina atribuída, mantendo a escolha de turma apenas em operações acadêmicas.
+- [x] Migrar o banco de dados e validar as novas atribuições por disciplina com testes e interface.
+- [x] Cobrir por teste integrado a criação, conflito e remoção de atribuição somente por disciplina.
+- [x] Validar em fluxo real a atribuição e remoção por disciplina sem turma, preservando o acesso docente restrito.
+- [x] Executar e cobrir o conflito de atribuição por disciplina pelo contrato administrativo em cenário integrado.
+- [x] Validar no navegador o ciclo temporário de criação, atribuição, acesso docente e remoção, restaurando o banco ao estado limpo.
+- [x] Cobrir o conflito de disciplina já atribuída pela rota administrativa conectada à camada de dados.
+- [x] Reexecutar o ciclo temporário após a correção do reset e confirmar que a remoção revoga o acesso do professor antes da limpeza final.
+- [x] Executar teste automatizado temporário sem mocks contra a persistência real para o conflito de atribuição por disciplina e limpar os registros ao término.
+- [x] Produzir vídeo demonstrativo persuasivo do sistema CEED, com telas reais, narração em português e formato adequado para compartilhamento com a direção.
+- [x] Refazer o vídeo demonstrativo com movimentos cinematográficos suaves e transições premium inspiradas na referência de animação fornecida.
+- [x] Revisar visualmente a versão premium renderizada e registrar a qualidade das transições antes da entrega.
+- [x] Entregar ao usuário a versão premium revisada como substituta do vídeo demonstrativo inicial.
+- [x] Preservar integralmente todos os cadastros, turmas, alunos, disciplinas, matrículas, notas, materiais e documentos existentes durante esta atualização.
+- [x] Permitir que administradores também cadastrem e lancem alunos em turmas, mantendo as mesmas validações de matrícula da Secretaria.
+- [x] Organizar notas e boletins por 1º, 2º, 3º e 4º bimestre nos portais de professor e aluno.
+- [x] Simplificar o lançamento de notas docentes para campos de seleção, com observação opcional e possibilidade de correção segura.
+- [x] Manter a definição de horários restrita aos perfis de Administração e Secretaria.
+- [x] Permitir que professores removam materiais enviados e definam prazo obrigatório quando o material for marcado como lição.
+- [x] Criar o Gerador de lições e atividades para professores, com até dez questões, alternativas ou propostas discursivas, seleção de turma e modelo visual oficial do CEED.
+- [x] Incorporar o logotipo fornecido ao modelo de lições sem alterar a imagem original enviada.
+- [x] Criar boletim acadêmico visualmente organizado, com assinatura verificável, download do aluno condicionado à liberação explícita da Administração e validação pública.
+- [x] Remover os alunos e professores cadastrados, incluindo seus vínculos acadêmicos associados, sem excluir ou desativar turmas.
+- [x] Confirmar que permanecem somente as contas institucionais autorizadas e que todas as turmas foram preservadas após a limpeza.
+- [x] Inserir no rodapé os dados oficiais do CEED: endereço, telefone, dependência privada e Código INEP 33504229.
+- [x] Incluir no rodapé as modalidades Educação Infantil, Ensino Fundamental I e II, Ensino Médio e EJA vespertino.
+- [x] Executar testes técnicos e revisão visual dos fluxos públicos para corrigir falhas identificadas antes da publicação.
+- [x] Revisar a navegação, a página institucional, o login e os portais acadêmicos em resoluções de celular, tablet e notebook.
+- [x] Corrigir transbordamentos, legibilidade, tabelas, formulários, cartões e menus identificados na revisão responsiva.
+- [x] Validar visualmente os principais caminhos nas três faixas de tela antes da publicação.
+- [x] Criar uma central de notificações internas por perfil para novas atividades, notas, arquivos publicados e respostas da Secretaria.
+- [x] Permitir marcar notificações como lidas e exibir indicadores de mensagens e avisos não lidos.
+- [x] Ampliar o atendimento com anexos seguros, respostas rápidas, pesquisa de conversas e categorias de atendimento.
+- [x] Criar uma área administrativa de manutenção com ativação, mensagem personalizada e bloqueio temporário de acesso aos demais perfis.
+- [x] Manter registrada a autorização do usuário para ativar a manutenção durante futuras atualizações que possam afetar o uso do sistema.
+- [x] Validar permissões, anexos, notificações e manutenção antes da publicação.
+- [x] Permitir que a Administração exporte o histórico consolidado de chamados encerrados em PDF para controle interno.
+- [x] Criar uma área da Secretaria para cadastrar, editar, ativar, desativar e excluir respostas rápidas do atendimento.
+- [x] Usar somente respostas rápidas ativas da Secretaria na central de atendimento.
+- [x] Validar permissões, geração do PDF consolidado e gestão das respostas rápidas antes da publicação.
+- [x] Inspecionar os motivos do timeout de implantação, incluindo tamanho de arquivos, dependências, build e inicialização.
+- [x] Corrigir a causa técnica identificada sem remover dados ou funcionalidades acadêmicas.
+- [x] Validar o build de produção e salvar uma versão capaz de implantar sem timeout.
+- [x] Analisar o vídeo de referência anexado e reproduzir sua linguagem de movimento em formato vertical 9:16.
+- [x] Mapear e capturar somente telas, páginas e funcionalidades reais do sistema CEED para a nova apresentação.
+- [x] Produzir roteiro, locução em português e legendas sincronizadas para demonstrar integralmente o sistema.
+- [x] Compor e validar o vídeo demonstrativo premium, com movimentos suaves, interface reconhecível e acabamento profissional.
+- [x] Corrigir a composição do cartão de encerramento para manter a assinatura final plenamente legível no vídeo premium.
+- [x] Criar uma miniatura vertical profissional para a publicação não listada do vídeo demonstrativo do CEED.
+- [x] Corrigir a entrega da miniatura do vídeo com arquivo diretamente acessível ao usuário.
+- [x] Refazer a miniatura em 9:16, com 1080 × 1920 pixels, para corresponder ao formato do vídeo.
+- [x] Adicionar um mapa Google Maps do endereço oficial do CEED na parte inferior da página inicial, com layout responsivo para computador, notebook, tablet e celular.
+- [x] Corrigir as exportações de respostas rápidas da Secretaria no backend para eliminar o erro de inicialização antes da publicação.

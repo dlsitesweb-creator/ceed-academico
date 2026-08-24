@@ -1,0 +1,90 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1786850789758,
+      "tag": "0000_slim_joseph",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1786851021191,
+      "tag": "0001_chubby_blue_blade",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1786851107415,
+      "tag": "0002_complex_songbird",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1786853299426,
+      "tag": "0003_smart_supreme_intelligence",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1787261270862,
+      "tag": "0004_regular_post",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1787271074938,
+      "tag": "0005_powerful_orphan",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1787280027578,
+      "tag": "0006_military_dreaming_celestial",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "5",
+      "when": 1787283186759,
+      "tag": "0007_perpetual_lionheart",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "5",
+      "when": 1787285196091,
+      "tag": "0008_striped_red_hulk",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "5",
+      "when": 1787289777945,
+      "tag": "0009_shallow_smiling_tiger",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "5",
+      "when": 1787328187447,
+      "tag": "0010_amazing_morgan_stark",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "5",
+      "when": 1787334014458,
+      "tag": "0011_right_midnight",
+      "breakpoints": true
+    }
+  ]
+}
